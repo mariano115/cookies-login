@@ -1,4 +1,4 @@
 const urlMongo =
-  "mongodb+srv://admin:admin@cluster0.3dwgpdj.mongodb.net/?retryWrites=true&w=majority";
+  process.env.MONGO_URI;
 
 module.exports = { urlMongo };
